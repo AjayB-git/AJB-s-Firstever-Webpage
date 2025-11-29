@@ -1,0 +1,176 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Abiezer John Bolado — Website Portfolio</title>
+  <meta name="description" content="Portfolio — About, Skills, Contact" />
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="wrap" id="top">
+    
+    <header class="top" aria-label="Top navigation">
+      <nav class="nav" role="navigation">
+        <div class="brand">
+          <div class="logo" aria-hidden="true">AJB</div>
+          <div style="font-weight:700">Abiezer John Bolado</div>
+        </div>
+
+        <div class="links" role="menubar" aria-label="Primary links">
+          <a class="link" href="#top">Home</a>
+          <a class="link" href="#about">About</a>
+          <a class="link" href="#skills">Skills</a>
+          <a class="link" href="#certificates">Certificates</a>
+          <a class="link" href="#projects">Projects</a>
+          <a class="link" href="#contact">Contact</a>
+        </div>
+
+        <div class="hamburger" role="button" aria-label="Open menu" tabindex="0">☰</div>
+      </nav>
+    </header>
+
+    
+    <section class="hero" aria-labelledby="intro-title">
+      <div class="left">
+        <h1 id="intro-title" class="name">Hi! I'm Abiezer John Bolado</h1>
+        <span class="subtitle" aria-hidden="true"> <span id="typed"></span><span class="cursor">█</span></span>
+        <p class="lead">Hi — I'm Abiezer John Bolado a beginner studying <strong>Bachelor of Science in Computer Science</strong>t Manuel S. Enverga University Foundation. I'm building this portfolio as a beginner, to learn HTML, CSS, Python, and JavaScript and to document what I learn along the way. So join me in my journey as a beginner student in software development.</p>
+
+        <div style="display:flex;align-items:center;gap:12px;flex-wrap:wrap;margin-top:18px">
+          <a class="cta" href="#skills" id="ctaBtn">See my skills ➜</a>
+        </div>
+      </div>
+
+      <div class="photo-wrap" aria-hidden="false">
+        <div class="photo" role="img" aria-label="Profile photo">
+          
+          <img src="/images/Sample_Pic_Portfolio.jpg" loading="lazy" alt="Profile photo" />
+        </div>
+      </div>
+    </section>
+
+    
+    <section id="about" class="card" aria-labelledby="about-title">
+      <h2 id="about-title">About Me</h2>
+      <p class="muted-small">
+        I am currently studying as <strong>Computer Science - Majoring in Software Development</strong> at Manuel S. Enverga University Foundation. I enjoy learning web development by building small projects and practicing responsive design. My goal is to improve my problem-solving skills and to become comfortable with building interactive UIs.
+      </p>
+    </section>
+
+   
+    <section id="skills" class="card" aria-labelledby="skills-title">
+      <h2 id="skills-title">What I've Learned / Skills</h2>
+      <p class="muted-small">Here are the core skills I'm focusing on and improving right now.</p>
+
+      <div class="skills-grid" style="margin-top:14px">
+        <div class="skill">
+          <h4>HTML &amp; CSS</h4>
+          <div class="bar" aria-hidden="true"><div class="bar-inner" data-perc="92"></div></div>
+        </div>
+
+
+        <div class="skill">
+          <h4>JavaScript </h4>
+          <div class="bar"><div class="bar-inner" data-perc="75"></div></div>
+        </div>
+
+        <div class="skill">
+          <h4>Python</h4>
+          <div class="bar"><div class="bar-inner" data-perc="80"></div></div>
+        </div>
+
+        <div class="skill">
+          <h4>Problem Solving & Web Designing</h4>
+          <div class="bar"><div class="bar-inner" data-perc="85"></div></div>
+        </div>
+      </div>
+    </section>
+
+    
+    <section id="certificates" class="card certificates-section" aria-labelledby="certificates-title">
+      <h2 id="certificates-title">Certificates</h2>
+      <p class="muted-small">A selection of certificates I have earned while learning and practicing web development and programming.</p>
+
+      <div class="projects-grid cert-grid" style="margin-top:14px">
+       
+        <div class="project-card cert-card">
+          <img src="/images/cert1.png" loading="lazy" alt="Certificate 1" />
+          <h3>Web Dev Certificate</h3>
+          <p class="muted-small">Completed foundational web development course — HTML, CSS, JavaScript.</p>
+        </div>
+
+        <div class="project-card cert-card">
+          <img src="/images/cert2.png" loading="lazy" alt="Certificate 2" />
+          <h3>Python Certificate</h3>
+          <p class="muted-small">Completed Python fundamentals and scripting.</p>
+        </div>
+
+        <div class="project-card cert-card">
+          <img src="/images/cert3.png" loading="lazy" alt="Certificate 3" />
+          <h3>Project-Based Learning</h3>
+          <p class="muted-small">Coursework focusing on small real projects and practical skills.</p>
+        </div>
+      </div>
+    </section>
+
+   
+    <section id="projects" class="card projects-section" aria-labelledby="projects-title">
+      <h2 id="projects-title">Projects</h2>
+      <p class="muted-small">A few projects inspired by the layout you showed in your screenshots.</p>
+
+      <div class="projects-grid" style="margin-top:14px">
+        <div class="project-card">
+          <img src="/images/yearbook.png" loading="lazy" alt="YearBook Website" />
+          <h3>YearBook Website</h3>
+          <p class="muted-small">Digital yearbook showcasing batch highlights, photos and profiles in a user-friendly layout.</p>
+          <div class="btn-row">
+            <a class="cta small" href="#" aria-label="Yearbook demo">Live Demo</a>
+            <a class="cta small" href="#" aria-label="Yearbook repo">Github Repo</a>
+          </div>
+        </div>
+
+        <div class="project-card">
+          <img src="/images/catgame.png" loading="lazy" alt="Cat Platformer Game" />
+          <h3>Cat Platformer Game made with Pygame</h3>
+          <p class="muted-small">Final course project — a platformer game featuring a cat character and multiple levels.</p>
+          <div class="btn-row">
+            <a class="cta small" href="#" aria-label="Cat game demo">Live Demo</a>
+            <a class="cta small" href="#" aria-label="Cat game repo">Github Repo</a>
+          </div>
+        </div>
+
+        <div class="project-card">
+          <img src="/images/austin.png" loading="lazy" alt="Analysis of Austin Reaves" />
+          <h3>Analysis of Austin Reaves</h3>
+          <p class="muted-small">A data-driven project examining PPG/MPG correlations and stat visualizations.</p>
+          <div class="btn-row">
+            <a class="cta small" href="#" aria-label="Analysis demo">Live Demo</a>
+            <a class="cta small" href="#" aria-label="Analysis repo">Github Repo</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    
+    <section id="contact" class="card" aria-labelledby="contact-title">
+      <h2 id="contact-title">Contact</h2>
+      <p class="muted-small">Feel free to check out my GitHub below.</p>
+
+      <div class="contact-social">
+        <a href="https://github.com/USERNAME" class="github-icon" target="_blank" rel="noopener">
+          
+          <img src="/images/github.svg" alt="GitHub logo" />
+          <span class="reveal-text">github.com/USERNAME</span>
+        </a>
+      </div>
+    </section>
+
+    <footer>
+      <div class="muted-small">© 2025 ABIEZER JOHN BOLADO — Built with ❤️</div>
+    </footer>
+  </div>
+
+  <script src="script.js" defer></script>
+</body>
+</html>
